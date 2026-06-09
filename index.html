@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>User Management</h1>
+    <nav>
+        <a href="#userForm">Add User</a>
+        <a href="#userList">View Users</a>
+    </nav>
+    <form id="userForm">
+        <input type="text" name="name" required placeholder="Name">
+        <input type="email" name="email" required placeholder="Email">
+        <select name="role" required>
+            <option value="">Select Role</option>
+            <option value="admin">Admin</option>
+            <option value="standard">Standard</option>
+        </select>
+        <button type="submit">Submit</button>
+    </form>
+    <ul id="userList"></ul>
+
+    <script src="api.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
